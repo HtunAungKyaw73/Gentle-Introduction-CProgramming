@@ -82,4 +82,4 @@ The repository includes VS Code build and debug configurations in [`.vscode/`](.
 
 ## License
 
-No root-level license is currently specified. See [`c-visualizer/LICENSE`](./c-visualizer/LICENSE) for the visualizer's license.
+This project is licensed under the [MIT License](./LICENSE). See [c-visualizer/LICENSE](./c-visualizer/LICENSE) for the visualizer's license.
