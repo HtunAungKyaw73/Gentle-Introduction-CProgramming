@@ -18,7 +18,7 @@ The examples are organized by topic:
 | [`programs/`](./programs/) | Practical examples such as searching, sorting-related exercises, calculators, recursion, and string handling |
 | [`_notes/`](./_notes/) | Comprehensive Learning Notes |
 
-The repository also contains [`c-visualizer/`](./c-visualizer/) (branded **C Lab**), an interactive browser-based simulator for supported `for` loops and conditional statements, with play/pause/replay, stepping, a timeline, variable tracking, and `printf` output. See its [README](./c-visualizer/README.md) for setup and usage details.
+The interactive `c-visualizer/` (branded **C Lab**) is maintained in its own repository and is no longer bundled in this one. See that repository's README for setup and usage details.
 
 ## Requirements
 
@@ -72,7 +72,7 @@ The repository includes VS Code build and debug configurations in [`.vscode/`](.
 4. Continue with conditions in [`control-flow/`](./control-flow/) and loops in [`looping/`](./looping/).
 5. Move on to functions and preprocessing.
 6. Apply the concepts in [`programs/`](./programs/).
-7. Use [`c-visualizer/`](./c-visualizer/) to step through supported loops and conditionals visually.
+7. (Optional) Use the separate C Lab visualizer repository to step through supported loops and conditionals visually.
 
 ## Notes
 
@@ -82,4 +82,4 @@ The repository includes VS Code build and debug configurations in [`.vscode/`](.
 
 ## License
 
-This project is licensed under the [MIT License](./LICENSE). See [c-visualizer/LICENSE](./c-visualizer/LICENSE) for the visualizer's license.
+This project is licensed under the [MIT License](./LICENSE). The C Lab visualizer is licensed separately in its own repository.
