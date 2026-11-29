@@ -1,1 +1,1 @@
-print("This is a merge conflict example in Python.")
+print("Hello, World!")
