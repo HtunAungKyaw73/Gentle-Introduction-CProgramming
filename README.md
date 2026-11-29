@@ -18,7 +18,7 @@ The examples are organized by topic:
 | [`programs/`](./programs/) | Practical examples such as searching, sorting-related exercises, calculators, recursion, and string handling |
 | [`_notes/`](./_notes/) | Comprehensive Learning Notes |
 
-The interactive `c-visualizer/` (branded **C Lab**) is maintained in its own repository and is no longer bundled in this one. See that repository's README for setup and usage details.
+The interactive `c-visualizer/` (branded **C Lab**) is maintained in its own repository at [HtunAungKyaw73/C-Visualizer](https://github.com/HtunAungKyaw73/C-Visualizer) and is no longer bundled in this one. See that repository's README for setup and usage details.
 
 ## Requirements
 
@@ -72,7 +72,7 @@ The repository includes VS Code build and debug configurations in [`.vscode/`](.
 4. Continue with conditions in [`control-flow/`](./control-flow/) and loops in [`looping/`](./looping/).
 5. Move on to functions and preprocessing.
 6. Apply the concepts in [`programs/`](./programs/).
-7. (Optional) Use the separate C Lab visualizer repository to step through supported loops and conditionals visually.
+7. (Optional) Use the [C Lab visualizer](https://github.com/HtunAungKyaw73/C-Visualizer) to step through supported loops and conditionals visually.
 
 ## Notes
 
