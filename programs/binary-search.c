@@ -27,7 +27,7 @@ int binary_search(int arr[], int size, int target)
 
 int main()
 {
-    int arr[] = {2, 3, 4, 5, 8}; // Sorted array for binary search
+    int arr[] = {1, 2, 3, 4, 5, 6}; // Sorted array for binary search
     int size = sizeof(arr) / sizeof(arr[0]);
     int target = 4;
 
