@@ -66,7 +66,7 @@ int main(void)
     int result = calculate(); // function invocation
     printf("Result: %d %c %d = %d\n", NUM1, OPERATION, NUM2, result);
 
-    printf("Thank you for using the calculator program and see u soon, %s", NAME);
+    printf("Thank you for using the calculators programs and see u soon, %s", NAME);
 
     return 0;
 }
