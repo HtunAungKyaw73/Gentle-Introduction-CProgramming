@@ -18,7 +18,7 @@ The examples are organized by topic:
 | [`programs/`](./programs/) | Practical examples such as searching, sorting-related exercises, calculators, recursion, and string handling |
 | [`_notes/`](./_notes/) | Comprehensive Learning Notes |
 
-The repository also contains [`c-visualizer/`](./c-visualizer/), an interactive browser-based simulator for supported `for` loops and conditional statements. See its [README](./c-visualizer/README.md) for setup and usage details.
+The repository also contains [`c-visualizer/`](./c-visualizer/) (branded **C Lab**), an interactive browser-based simulator for supported `for` loops and conditional statements, with play/pause/replay, stepping, a timeline, variable tracking, and `printf` output. See its [README](./c-visualizer/README.md) for setup and usage details.
 
 ## Requirements
 

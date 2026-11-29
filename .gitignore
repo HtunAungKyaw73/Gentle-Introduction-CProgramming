@@ -1,0 +1,9 @@
+# c-visualizer is its own repository
+/c-visualizer/
+
+# compiled C executables (no extension)
+*.o
+
+# macOS
+.DS_Store
+
