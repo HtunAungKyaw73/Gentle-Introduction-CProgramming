@@ -136,6 +136,72 @@ __*(or)*__ wirtten as `__*text*__`
     4. Example 4
 8. Example 5
 
-- HTML syntax :
 
+- HTML syntax :
 <code><ol><li>&lt;ol&gt;</li><li>&lt;li&gt;"Example 1"&lt;/li&gt;</li><ol><li>&lt;ol&gt;</li><li>&lt;li&gt;"Example 2"&lt;/li&gt;</li><li>&lt;/ol&gt;</li></ol><li>&lt;li&gt;"Example 1"&lt;/li&gt;</li><li>&lt;/ol&gt;</li></ol></code>
+
+
+### 5.2 Unordered List
+Meaning - list without number list
+Use ( - ) , ( * ) or ( + ) to creat the list
+
+- `-`Example 2
+* `*`Example 2
++ `+`Example 3
+
+HTML syntax :
+<ul>
+<li>&lt;ul&gt;</li>
+<li>&lt;li&gt;Example 1&lt;/li&gt;</li>
+<li>&lt;/ul&gt;</li>
+</ul>
+
+### 5.3 Adding elements in Lists
+ * `*` Fist line
+ * `*` Second line
+
+    (Tab)Another separated sentence.
+
+* `*` Third line
+
+HTML syantax :
+<ul>
+<li><p>&lt;/ul&gt;
+<li><p>&lt;li&gt;&lt;p&gt;First sentence&lt;/p&gt;&lt;/li&gt;</p></li>
+<li><p>&lt;li&gt;&lt;p&gt;Second sentence&lt;/p&gt;&lt;/li&gt;</p></li>
+    <p>&lt;p&gt; Another reparated sentence. &lt;/p&gt;</p></li>
+<li><p>&lt;li&gt;&lt;p&gt;Third sentence&lt;/p&gt;&lt;/li&gt;</p></li>
+<li><p>&lt;/ul&gt;</p></li>
+</ul>
+
+# 6. Code Block
+
+Markdown format : eight space or two tabs
+
+1. First line
+2. Second line  
+
+        <html>
+            <head>
+                <title>Test</title>
+            </head>
+
+3. Final line
+
+HTML syntax : 
+
+<ol>
+<li><p>&lt;ol&gt;
+<li><p>&lt;li&gt;&lt;p&gt;First Line&lt;/p&gt;&lt;/li&gt;</p></li>
+<li><p>&lt;li&gt;&lt;p&gt;Second Line&lt;/p&gt;</p>
+    <pre><code> &lt;pre&gt;&lt;code&gt;&amp;lt;<strong>html</strong>&amp;gt;
+        &amp;lt;<strong>head</strong>&amp;gt;
+            &amp;lt;<strong>title</strong>&amp;gt; Test &amp;lt;<strong>/tile</strong>&amp;gt;
+        &amp;lt;<strong>/head</strong>&amp;gt;
+    &lt;/code&gt;&lt;/pre&gt; </code></pre>  
+</li>
+<li><p>&lt;/li&gt;</p></li>
+<li><p>&lt;li&gt;&lt;p&gt; Final Line &lt;/p&gt;&lt;/li&gt;</p></li>
+<li><p>&lt;/ol&gt;</p></li>
+</ol>
+
