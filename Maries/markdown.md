@@ -174,9 +174,15 @@ HTML syantax :
 <li><p>&lt;/ul&gt;</p></li>
 </ul>
 
-# 6. Code Block
+# 6. Code
 
-Markdown format : eight space or two tabs
+Markdown syntax : `` `code` ``
+
+HTML syntax : &lt;code&gt; text &lt;/code&gt;
+
+### 7.1 Code Blocks
+
+Markdown format : skip one line and eight space or two tabs
 
 1. First line
 2. Second line  
@@ -190,18 +196,67 @@ Markdown format : eight space or two tabs
 
 HTML syntax : 
 
-<ol>
-<li><p>&lt;ol&gt;
-<li><p>&lt;li&gt;&lt;p&gt;First Line&lt;/p&gt;&lt;/li&gt;</p></li>
-<li><p>&lt;li&gt;&lt;p&gt;Second Line&lt;/p&gt;</p>
-    <pre><code> &lt;pre&gt;&lt;code&gt;&amp;lt;<strong>html</strong>&amp;gt;
-        &amp;lt;<strong>head</strong>&amp;gt;
-            &amp;lt;<strong>title</strong>&amp;gt; Test &amp;lt;<strong>/tile</strong>&amp;gt;
-        &amp;lt;<strong>/head</strong>&amp;gt;
-    &lt;/code&gt;&lt;/pre&gt; </code></pre>  
-</li>
-<li><p>&lt;/li&gt;</p></li>
-<li><p>&lt;li&gt;&lt;p&gt; Final Line &lt;/p&gt;&lt;/li&gt;</p></li>
-<li><p>&lt;/ol&gt;</p></li>
-</ol>
+<pre><code><ol><li><p>&lt;ol&gt;
+<li><p>&lt;li&gt;&lt;p&gt;First Line&lt;/p&gt;&lt;/li&gt;</p></li><li><p>&lt;li&gt;&lt;p&gt;Second Line&lt;/p&gt;</p><code>&lt;code&gt;
+    &amp;lt;<strong>html</strong>&amp;gt;
+    &amp;lt;<strong>head</strong>&amp;gt;
+        &amp;lt;<strong>title</strong>&amp;gt; Test
+    &amp;lt;<strong>/tile</strong>&amp;gt;
+    &amp;lt;<strong>/head</strong>&amp;gt;
+&lt;/code&gt;</code>
+<li><p>&lt;li&gt;&lt;p&gt; Final Line &lt;/p&gt;&lt;/li&gt;</p></li><li><p>&lt;/ol&gt;</p></li></ol></code></pre>
+
+# 7. Horizontal Rules
+
+Markdown syntax : *** (or) --- (or) ___  
+___
+
+Html syantax : `<hr />`
+
+<hr />
+
+# 8. Links
+
+Markdown sytnax : `[The name of the Link](Link)"Tell where the link goes"`
+
+HTML syntax : <code>&lt;a href="link" title="tell where the link goes" &gt;The name of link&lt;/a&gt;</code>
+
+Example : <a href="https://plus.unsplash.com/premium_photo-1682308359145-a9b0139e2404?q=80&w=1243&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" title="to upsplash">Cloud</a>
+
+### 8.1 URLs AND Email Address
+
+Markdown syntax : ` < > `  
+
+HTML syntax : `<a href="Link">Same Link(or)name you want to represent link URL</a>`
+
+Example <a href="https://github.com/Thet-Htar-Swe25/C-programming">Maries' Github</a>
+
+### 8.2 Images
+Markdown syntax : ![(alt text) Describe what the image shows](image's link)
+
+:Alt text will be shown as the text label only in pdf file 
+
+![Cloud](https://plus.unsplash.com/premium_photo-1682308359145-a9b0139e2404?q=80&w=1243&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)
+
+HTML syntax :  
+
+<code>&lt;img src="Image's link" alt="Image Defination"/&gt;</code>  
+
+### 8.3 Formatting Links
+
+use thoese ` ** ** ` or `* *` before adn after the brackets and parentheses
+
+HTML syntax :
+`<strong> <a href="Link">Link representation name </a> </strong>`
+
+# 9. Escaping Characters
+
+Markdown syntax : Add backslash( \\ ) infront of the character  
+
+HTML syntax : `<p>* Text </p>`  
+
+Character you can excape -  
+`\ * _ {} [] () # + - . ! |` ` ` `  
+
+# EXTENDED SYNTAX
 
