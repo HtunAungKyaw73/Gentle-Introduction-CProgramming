@@ -190,18 +190,16 @@ Markdown format : eight space or two tabs
 
 HTML syntax : 
 
-<ol>
-<li><p>&lt;ol&gt;
+<pre><code><ol><li><p>&lt;ol&gt;
+
 <li><p>&lt;li&gt;&lt;p&gt;First Line&lt;/p&gt;&lt;/li&gt;</p></li>
-<li><p>&lt;li&gt;&lt;p&gt;Second Line&lt;/p&gt;</p>
-    <pre><code> &lt;pre&gt;&lt;code&gt;&amp;lt;<strong>html</strong>&amp;gt;
+<li><p>&lt;li&gt;&lt;p&gt;Second Line&lt;/p&gt;</p><code>&lt;code&gt;&amp;lt;<strong>html</strong>&amp;gt;
         &amp;lt;<strong>head</strong>&amp;gt;
-            &amp;lt;<strong>title</strong>&amp;gt; Test &amp;lt;<strong>/tile</strong>&amp;gt;
+            &amp;lt;<strong>title</strong>&amp;gt; Test
+        &amp;lt;<strong>/tile</strong>&amp;gt;
         &amp;lt;<strong>/head</strong>&amp;gt;
-    &lt;/code&gt;&lt;/pre&gt; </code></pre>  
+&lt;/code&gt;</code> 
 </li>
 <li><p>&lt;/li&gt;</p></li>
 <li><p>&lt;li&gt;&lt;p&gt; Final Line &lt;/p&gt;&lt;/li&gt;</p></li>
-<li><p>&lt;/ol&gt;</p></li>
-</ol>
-
+<li><p>&lt;/ol&gt;</p></li></ol></code></pre>
