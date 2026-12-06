@@ -174,6 +174,49 @@ HTML syantax :
 <li><p>&lt;/ul&gt;</p></li>
 </ul>
 
+### 5.4 Defination Lists
+
+Markdown syntax : add ( : plus 'space') on the line you want to creat defination lists 
+
+HTML syntax :
+
+```
+<dl>
+    <dt>First line</dt>
+    <dd> First defination list </dd>
+    <dd> Second defination list </dd>
+    <dt>Second line</dt>
+    <dd> First defination list </dd>
+</dl>
+```
+
+Example preview:
+<dl>
+    <dt>First line</dt>
+    <dd> First defination list </dd>
+    <dd> Second defination list </dd>
+    <dt>Second line</dt>
+    <dd> First defination list </dd>
+</dl>
+
+### 5.5 Task Lists
+
+Markdown syntax:
+
+```
+Daily tasks :
+- [x] First chore
+- [ ] Second chore
+- [ ] Third chore
+```
+
+Example preview:
+
+Daily tasks :
+- [x] First chore
+- [ ] Second chore
+- [ ] Third chore
+
 # 6. Code
 
 Markdown syntax : `` `code` ``
@@ -249,14 +292,252 @@ use thoese ` ** ** ` or `* *` before adn after the brackets and parentheses
 HTML syntax :
 `<strong> <a href="Link">Link representation name </a> </strong>`
 
+Example :  <a href="https://github.com/Thet-Htar-Swe25/C-programming"> Maries Github </a>
+
+### 8.4 Automatic URL Linking
+
+Markdown processors automatically turn the URL into links. 
+
+Examples :  https://github.com/Thet-Htar-Swe25/C-programming
+
+### 8.5 Disabling Automatic URL Linking
+
+just use either this ( ``` ` ` ``` ) or this ( ```<code> .... </code>```) for HTML  , if you want to disable the linking. 
+
 # 9. Escaping Characters
 
 Markdown syntax : Add backslash( \\ ) infront of the character  
 
 HTML syntax : `<p>* Text </p>`  
 
-Character you can excape -  
-`\ * _ {} [] () # + - . ! |` ` ` `  
+Character you can excape with ( \\ )-  
+`\ * _ {} [] () # + - . ! |` ` ` ` 
 
-# EXTENDED SYNTAX
+### 9.1 Excaping characters for others
+
+for  
+( | ) is (&#124)\
+(< and >) is (`&lt; and &gt;`)\
+(`&`) is (`&amp;`)
+
+# 10. Table
+
+- Three or more ( --- ) to separate header from the contenet and ( | ) to separate each row
+
+```
+| Header 1 | Header 2 |
+| -------- | -------- |
+| Text 1   | Text 2   |
+| Text 3   | Text 4   |
+```
+Markdown example :
+| Header 1 | Header 2 |
+| -------- | -------- |
+| Text 1| Text 2|
+| Text 3| Text 4|
+
+
+HTML syntax :
+
+```
+<table>
+    <thead>
+        <tr class="header">
+            <th>Header 1</th>
+            <th>Header 2</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="odd">
+            <td>Text 1</td>
+            <td>Text 2</td>
+        </tr>
+        <tr class="even">
+            <td>Text 3</td>
+            <td>Text 4</td>
+        </tr>
+    </tbody>
+</table>
+```
+
+HTML example :
+<table>
+    <thead>
+        <tr class="header">
+            <th>Header 1</th>
+            <th>Header 2</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="odd">
+            <td>Text 1</td>
+            <td>Text 2</td>
+        </tr>
+        <tr class="even">
+            <td>Text 3</td>
+            <td>Text 4</td>
+        </tr>
+    </tbody>
+</table>
+
+# 11. Alignment
+
+- Alignment make the text stick to the left or right or stay in the middle 
+
+Markdown syntax:
+
+```
+| Header 1 | Header 2 | Header 3 |
+|:--- |:---:|---:|
+|Text 1|Text 2|Text 3|
+```
+
+Markdown example:
+
+| Header 1 | Header 2 | Header 3 |
+|:--- |:---:|---:|
+|Text 1|Text 2|Text 3|  
+
+HTML syntax:
+
+```
+<table>
+    <thead>
+        <tr class="header">
+            <th style="text-align: left;">Header 1</th>
+            <th style="text-align: center;">Header 2</th>
+            <th style="text-align: right;">Header 3</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="odd">
+            <td style="text-align: left;">Text 1</td>
+            <td style="text-align: center;">Text 2</td>
+            <td style="text-align: right;">Text 3</td>
+        </tr>
+        <tr class="even">
+            <td style="text-align: left;">Text 4</td>
+            <td style="text-align: center;">Text 5</td>
+            <td style="text-align: right;">Text 6</td>
+        </tr>
+    </tbody>
+</table>
+```
+
+HTML example:
+
+<table>
+    <thead>
+        <tr class="header">
+            <th style="text-align: left;">Header 1</th>
+            <th style="text-align: center;">Header 2</th>
+            <th style="text-align: right;">Header 3</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="odd">
+            <td style="text-align: left;">Text 1</td>
+            <td style="text-align: center;">Text 2</td>
+            <td style="text-align: right;">Text 3</td>
+        </tr>
+        <tr class="even">
+            <td style="text-align: left;">Text 4</td>
+            <td style="text-align: center;">Text 5</td>
+            <td style="text-align: right;">Text 6</td>
+        </tr>
+    </tbody>
+</table>
+
+# 12. Syntax Highlight
+- need to mention the name of the language after opened code fence
+
+markdown syntax:
+````
+```c
+int main(void) { return 0; }
+```
+````
+
+ example:
+```c
+int main(void) { return 0; }
+```
+
+HTML syntax:
+```
+<pre><code class="language-c">
+int main(void) { return 0; }
+</code></pre>
+```
+
+# 13. Footnotes
+
+Markdown syntax:
+
+```
+There are two type of charged particles [^1].
+
+[^1]: positive charged and negative charged.
+```
+Example:  
+There are two type of charged particles [^1].
+
+[^1]: positive charged and negative charged.
+
+HTML syntax:
+
+```
+<p>There are two type of charged particles <a href="#fn1" class="foornote-ref" id="fnre\f1"><sup>1<sup></a></p>
+
+<section class="footnotes">
+<hr />
+    <ol>
+    <li id="fn1">
+        <p>positive charged and negative charged <a href="#fnref1"class=\"footnote-back">&#8617;&#xFE0E;</a></p>
+    </li>
+    </ol>
+</section>
+```
+
+Example preview output:
+<p>There are two type of charged particles <a href="#fn1" class="foornote-ref" id="fnre\f1"><sup>1<sup></a></p>
+
+<section class="footnotes">
+<hr />
+<ol>
+ <li id="fn1">
+ <p>positive charged and negative charged <a href="#fnref1"class=\"footnote-back">&#8617;&#xFE0E;</a></p>
+ </li>
+</ol>
+</section>
+
+# 14. Heading IDs
+
+Markdown syntax : ``` ### Heading {#custom-id}```
+
+HTML syntax : ``` <h3 id="custom-id">My Great Heading</h3>```
+
+### 14.1 Link to Heading IDs
+
+Markdown syntax : ```[Heading IDs](#heading-ids)```
+
+HTML syntax : ``` <a href="Heading-ids">Heading IDs</a> ```
+
+Example:
+### My Markdown notes
+.\
+.\
+.\
+.\
+.\
+Go to [the notes about footnotes](#13-footnotes)
+
+# 15. Strikethrough
+
+Markdown syntaX : ```This ~~word~~ is removed```
+
+HTML syntax : ```This <del>word</del> is removed.```
+
+Example preview :  
+This <del>word</del> is removed.
 
